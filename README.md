@@ -10,22 +10,17 @@ A full-stack monorepo demonstrating core payment gateway concepts like idempoten
 ## Setup
 
 1. **Clone the repository** and navigate into it.
-2. **Install all dependencies**:
-   ```bash
-   npm run setup
-   ```
-   This installs dependencies for the root, client, and server folders.
-3. **Configure Environment Variables**:
+2. **Configure Environment Variables**:
    Create a `.env` file in the `server` directory (you can use `server/.env.example` as a template).
    ```bash
    cp server/.env.example server/.env
    ```
    Ensure your PostgreSQL credentials are correct.
-4. **Database Setup**:
+3. **Database Setup**:
    The system is designed to be self-bootstrapping. On the first run, the server will:
    - Check if the database (default: `payment_gateway`) exists and create it if necessary.
    - Automatically create the `transactions` table.
-5. **Run the application**:
+4. **Run the application**:
    ```bash
    npm run dev
    ```
